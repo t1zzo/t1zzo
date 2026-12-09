@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 200" width="590" height="200" role="img" aria-label="Solaris, co-founder: a Minecraft 1.8.9 client for Windows with 105 modules.">
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: Inter, "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .orbit { transform-origin: 500px 52px; animation: spin 14s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="590" height="200" rx="20" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="589" height="199" rx="19.5" fill="none" stroke="#fff" stroke-opacity="0.1"/>
+
+  <rect x="32" y="30" width="112" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <text class="mono" x="88" y="48" font-size="12" text-anchor="middle" fill="#d4d4d4" letter-spacing="1">CO-FOUNDER</text>
+
+  <g>
+    <circle cx="500" cy="52" r="8" fill="#fff"/>
+    <circle cx="500" cy="52" r="22" fill="none" stroke="#fff" stroke-opacity="0.15"/>
+    <g class="orbit"><circle cx="522" cy="52" r="3" fill="#fff" fill-opacity="0.8"/></g>
+  </g>
+
+  <text class="sans" x="30" y="120" font-size="38" font-weight="800" letter-spacing="-1.5" fill="#fff">Solaris</text>
+  <text class="sans" x="32" y="152" font-size="16" fill="#9a9a9a">Minecraft 1.8.9 client for Windows · 105 modules</text>
+  <text class="mono" x="32" y="180" font-size="12" fill="#5a5a5a">solaris-client.cc ↗</text>
+</svg>

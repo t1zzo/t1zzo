@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 200" width="590" height="200" role="img" aria-label="T1zzo Studio: automation for websites, purchases, bots and the routine work around them.">
+  <defs>
+    <radialGradient id="glow" cx="100%" cy="0%" r="90%">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .sans { font-family: Inter, "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .bar { animation: load 2.6s cubic-bezier(.6,0,.2,1) infinite; transform-box: fill-box; transform-origin: left; }
+    .b2 { animation-delay: .35s; }
+    .b3 { animation-delay: .7s; }
+    @keyframes load { 0% { transform: scaleX(0.15); } 60%, 100% { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="590" height="200" rx="20" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="589" height="199" rx="19.5" fill="none" stroke="#fff" stroke-opacity="0.1"/>
+
+  <rect x="32" y="30" width="84" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <text class="mono" x="74" y="48" font-size="12" text-anchor="middle" fill="#d4d4d4" letter-spacing="1">STUDIO</text>
+
+  <g fill="#fff">
+    <rect x="470" y="36" width="76" height="3" rx="1.5" fill-opacity="0.1"/>
+    <rect class="bar" x="470" y="36" width="76" height="3" rx="1.5" fill-opacity="0.85"/>
+    <rect x="470" y="50" width="76" height="3" rx="1.5" fill-opacity="0.1"/>
+    <rect class="bar b2" x="470" y="50" width="76" height="3" rx="1.5" fill-opacity="0.6"/>
+    <rect x="470" y="64" width="76" height="3" rx="1.5" fill-opacity="0.1"/>
+    <rect class="bar b3" x="470" y="64" width="76" height="3" rx="1.5" fill-opacity="0.4"/>
+  </g>
+
+  <text class="sans" x="30" y="120" font-size="38" font-weight="800" letter-spacing="-1.5" fill="#fff">T1zzo Studio</text>
+  <text class="sans" x="32" y="152" font-size="16" fill="#9a9a9a">Automation for websites, purchases and bots</text>
+  <text class="mono" x="32" y="180" font-size="12" fill="#5a5a5a">t1zzo.com ↗</text>
+</svg>

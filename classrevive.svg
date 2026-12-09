@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="ClassRevive: four decompilers, recompiled with javac and compared with the original bytecode; the best version of each method is kept.">
+  <defs>
+    <radialGradient id="glow" cx="80%" cy="20%" r="80%">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="420" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: Inter, "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .wire { fill: none; stroke: #fff; stroke-opacity: 0.16; stroke-width: 1.2; }
+    .spark { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 2 400; animation: run 2.8s linear infinite; }
+    .d1 { animation-delay: -0.7s; }
+    .d2 { animation-delay: -1.4s; }
+    .d3 { animation-delay: -2.1s; }
+    .pill { fill: #0d0d0d; stroke: #fff; stroke-opacity: 0.14; }
+    .box { fill: #0f0f0f; stroke: #fff; stroke-opacity: 0.2; }
+    .win { fill: #f2f2f2; }
+    .glowbox { animation: breathe 3s ease-in-out infinite; transform-origin: 1012px 279px; }
+    @keyframes run { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -402; } }
+    @keyframes breathe { 50% { opacity: .55; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#glow)"/>
+
+    <!-- title -->
+    <text class="mono" x="56" y="66" font-size="13" fill="#6a6a6a" letter-spacing="1.5">FEATURED · 2026 · JAVA</text>
+    <text class="sans" x="54" y="118" font-size="50" font-weight="800" letter-spacing="-2" fill="#fff">ClassRevive</text>
+    <text class="sans" x="56" y="152" font-size="19" fill="#9a9a9a">Readable Java from compiled code, and a measure of how much of it is right.</text>
+
+    <!-- inputs -->
+    <g class="mono" font-size="13">
+      <rect class="pill" x="904" y="48" width="70" height="28" rx="14"/>
+      <text x="939" y="67" text-anchor="middle" fill="#bdbdbd">.class</text>
+      <rect class="pill" x="982" y="48" width="58" height="28" rx="14"/>
+      <text x="1011" y="67" text-anchor="middle" fill="#bdbdbd">.jar</text>
+      <rect class="pill" x="1048" y="48" width="96" height="28" rx="14"/>
+      <text x="1096" y="67" text-anchor="middle" fill="#bdbdbd">.apk</text>
+    </g>
+
+    <!-- wires -->
+    <path class="wire" d="M206 222 C 290 222, 290 279, 372 279"/>
+    <path class="wire" d="M206 262 C 290 262, 290 279, 372 279"/>
+    <path class="wire" d="M206 302 C 290 302, 290 279, 372 279"/>
+    <path class="wire" d="M206 342 C 290 342, 290 279, 372 279"/>
+    <path class="wire" d="M528 279 H 620"/>
+    <path class="wire" d="M830 279 H 912"/>
+
+    <path class="spark" d="M206 222 C 290 222, 290 279, 372 279 H 912"/>
+    <path class="spark d1" d="M206 262 C 290 262, 290 279, 372 279 H 912"/>
+    <path class="spark d2" d="M206 302 C 290 302, 290 279, 372 279 H 912"/>
+    <path class="spark d3" d="M206 342 C 290 342, 290 279, 372 279 H 912"/>
+
+    <!-- decompilers -->
+    <g class="mono" font-size="15">
+      <rect class="pill" x="56" y="205" width="150" height="34" rx="17"/>
+      <text x="131" y="227" text-anchor="middle" fill="#e5e5e5">CFR</text>
+      <rect class="pill" x="56" y="245" width="150" height="34" rx="17"/>
+      <text x="131" y="267" text-anchor="middle" fill="#e5e5e5">Vineflower</text>
+      <rect class="pill" x="56" y="285" width="150" height="34" rx="17"/>
+      <text x="131" y="307" text-anchor="middle" fill="#e5e5e5">Procyon</text>
+      <rect class="pill" x="56" y="325" width="150" height="34" rx="17"/>
+      <text x="131" y="347" text-anchor="middle" fill="#e5e5e5">JADX</text>
+    </g>
+    <text class="mono" x="56" y="190" font-size="12" fill="#5a5a5a" letter-spacing="1">DECOMPILE</text>
+
+    <!-- stages -->
+    <rect class="box" x="372" y="251" width="156" height="56" rx="14"/>
+    <text class="mono" x="450" y="285" font-size="17" text-anchor="middle" fill="#fff">javac</text>
+    <text class="mono" x="372" y="236" font-size="12" fill="#5a5a5a" letter-spacing="1">RECOMPILE</text>
+
+    <rect class="box" x="620" y="251" width="210" height="56" rx="14"/>
+    <text class="mono" x="725" y="285" font-size="16" text-anchor="middle" fill="#fff">bytecode diff</text>
+    <text class="mono" x="620" y="236" font-size="12" fill="#5a5a5a" letter-spacing="1">COMPARE WITH ORIGINAL</text>
+
+    <rect class="glowbox" x="906" y="245" width="244" height="68" rx="18" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+    <rect class="win" x="912" y="251" width="232" height="56" rx="14"/>
+    <text class="mono" x="1028" y="285" font-size="16" font-weight="700" text-anchor="middle" fill="#000">best, per method</text>
+    <text class="mono" x="912" y="236" font-size="12" fill="#5a5a5a" letter-spacing="1">KEEP WHAT THE EVIDENCE SUPPORTS</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="419" rx="21.5" fill="none" stroke="#fff" stroke-opacity="0.1"/>
+</svg>

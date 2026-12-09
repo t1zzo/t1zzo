@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-label="Timeline: DM Labs 2020 to 2021, Meta107 2021 to 2022, Cyberterium 2022 to 2023, T1zzo 2026 to now.">
+  <defs>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: Inter, "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .pulse { transform-origin: 1020px 104px; animation: pulse 2.4s ease-out infinite; }
+    .travel { stroke-dasharray: 60 1100; animation: travel 5s linear infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .5; } 100% { transform: scale(3); opacity: 0; } }
+    @keyframes travel { from { stroke-dashoffset: 60; } to { stroke-dashoffset: -1000; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1200" height="190" rx="20" fill="#050505"/>
+  <rect x="0.5" y="0.5" width="1199" height="189" rx="19.5" fill="none" stroke="#fff" stroke-opacity="0.1"/>
+
+  <text class="mono" x="56" y="44" font-size="13" fill="#6a6a6a" letter-spacing="1.5">TIMELINE</text>
+
+  <line x1="56" y1="104" x2="1144" y2="104" stroke="url(#line)" stroke-width="1.5"/>
+  <line class="travel" x1="56" y1="104" x2="1020" y2="104" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+
+  <g class="sans">
+    <circle cx="180" cy="104" r="5" fill="#050505" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="180" y="84" font-size="20" font-weight="700" text-anchor="middle" fill="#bdbdbd">DM Labs</text>
+    <text class="mono" x="180" y="136" font-size="13" text-anchor="middle" fill="#5a5a5a">2020 — 2021</text>
+
+    <circle cx="460" cy="104" r="5" fill="#050505" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="460" y="84" font-size="20" font-weight="700" text-anchor="middle" fill="#bdbdbd">Meta107</text>
+    <text class="mono" x="460" y="136" font-size="13" text-anchor="middle" fill="#5a5a5a">2021 — 2022</text>
+
+    <circle cx="740" cy="104" r="5" fill="#050505" stroke="#fff" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="740" y="84" font-size="20" font-weight="700" text-anchor="middle" fill="#bdbdbd">Cyberterium</text>
+    <text class="mono" x="740" y="136" font-size="13" text-anchor="middle" fill="#5a5a5a">2022 — 2023</text>
+
+    <circle class="pulse" cx="1020" cy="104" r="6" fill="#fff"/>
+    <circle cx="1020" cy="104" r="6" fill="#fff"/>
+    <text x="1020" y="84" font-size="22" font-weight="800" text-anchor="middle" fill="#fff">T1zzo</text>
+    <text class="mono" x="1020" y="136" font-size="13" text-anchor="middle" fill="#a3a3a3">2026 — now</text>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="T1zzo — automation and reverse engineering">
+  <defs>
+    <radialGradient id="glow" cx="28%" cy="45%" r="75%">
+      <stop offset="0" stop-color="#171717"/>
+      <stop offset="1" stop-color="#040404"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9a9a9a"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#fff" fill-opacity="0.045"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: Inter, "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+    .base { fill: none; stroke: #fff; stroke-opacity: 0.05; }
+    .flow { fill: none; stroke: url(#fade); stroke-width: 1.2; stroke-dasharray: 160 840; animation: flow 10s linear infinite; }
+    .f2 { animation-duration: 13s; animation-delay: -4s; stroke-opacity: 0.6; }
+    .f3 { animation-duration: 16s; animation-delay: -9s; stroke-opacity: 0.4; }
+    .f4 { animation-duration: 11s; animation-delay: -2s; stroke-opacity: 0.5; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .pulse { transform-origin: 1012px 68px; animation: pulse 2.4s ease-out infinite; }
+    .rise { animation: rise 1s cubic-bezier(.2,.8,.2,1) both; }
+    .r2 { animation-delay: .15s; }
+    .r3 { animation-delay: .3s; }
+    @keyframes flow { to { stroke-dashoffset: -1000; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(3.2); opacity: 0; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#glow)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+
+    <!-- streams -->
+    <path class="base" d="M-40 262 C 220 210, 420 320, 690 250 S 1040 190, 1240 236"/>
+    <path class="base" d="M-40 292 C 260 250, 520 330, 760 284 S 1060 250, 1240 270"/>
+    <path class="base" d="M-40 226 C 300 186, 520 270, 800 214 S 1080 160, 1240 196"/>
+    <path class="flow" d="M-40 262 C 220 210, 420 320, 690 250 S 1040 190, 1240 236"/>
+    <path class="flow f2" d="M-40 292 C 260 250, 520 330, 760 284 S 1060 250, 1240 270"/>
+    <path class="flow f3" d="M-40 226 C 300 186, 520 270, 800 214 S 1080 160, 1240 196"/>
+    <path class="flow f4" d="M-40 314 C 240 286, 560 338, 820 306 S 1100 282, 1240 300"/>
+
+    <!-- top bar -->
+    <text class="mono" x="64" y="74" font-size="15" fill="#6a6a6a" letter-spacing="1">~/t1zzo</text>
+    <circle cx="1012" cy="68" r="4" fill="#3ddc84"/>
+    <circle class="pulse" cx="1012" cy="68" r="4" fill="#3ddc84"/>
+    <text class="mono" x="1026" y="73" font-size="14" fill="#8a8a8a">building since 2021</text>
+
+    <!-- wordmark -->
+    <g class="rise">
+      <text class="sans" x="58" y="196" font-size="124" font-weight="800" letter-spacing="-3" fill="url(#ink)">T1zzo</text>
+    </g>
+    <g class="rise r2">
+      <text class="mono" x="66" y="246" font-size="20" fill="#a3a3a3">automation <tspan fill="#4a4a4a">·</tspan> reverse engineering <tspan fill="#4a4a4a">·</tspan> software internals</text>
+    </g>
+    <rect class="cursor" x="66" y="262" width="12" height="3" fill="#fff"/>
+
+    <!-- mark -->
+    <g transform="translate(1032 152) scale(0.26)"><g class="rise r3" fill="#fff" fill-opacity="0.9">
+      <circle cx="256" cy="256" r="212" fill="none" stroke="#fff" stroke-opacity="0.18" stroke-width="4"/>
+      <g transform="translate(-8 0)">
+        <path d="M136 150H336V196H259V362H213V196H136Z"/>
+        <path d="M284 280L306 262H340V362H306V296L284 304Z"/>
+        <rect x="352" y="346" width="40" height="16"/>
+      </g>
+    </g></g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="21.5" fill="none" stroke="#fff" stroke-opacity="0.1"/>
+</svg>
