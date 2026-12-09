@@ -1,60 +1,58 @@
 <div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:10213A,100:49A7FF&height=220&section=header&text=T1ZZO&fontSize=76&fontColor=EAF4FF&fontAlignY=38&desc=WEB%20DEVELOPMENT%20%E2%80%A2%20AUTOMATION%20%E2%80%A2%20REVERSE%20ENGINEERING&descAlignY=63&descSize=15&animation=fadeIn"
-    alt="T1zzo — web development, automation and reverse engineering"
-    width="100%"
-  />
 
-  <p>
-    <a href="https://t1zzo.com">
-      <img src="https://img.shields.io/badge/Website-t1zzo.com-49A7FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit t1zzo.com" />
-    </a>
-    <a href="https://github.com/t1zzo?tab=repositories">
-      <img src="https://img.shields.io/badge/GitHub-Projects-151B27?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub projects" />
-    </a>
-  </p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:141414&height=170&section=header&text=T1zzo&fontSize=64&fontColor=F5F5F5&fontAlignY=44&desc=Automation%20%C2%B7%20Reverse%20Engineering&descSize=14&descAlignY=72&descColor=8A8A8A" alt="T1zzo — automation and reverse engineering" width="100%" />
+
+<a href="https://t1zzo.com"><img src="https://img.shields.io/badge/t1zzo.com-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="t1zzo.com" /></a>
+<a href="https://github.com/t1zzo/classrevive"><img src="https://img.shields.io/badge/ClassRevive-000000?style=flat-square&logo=github&logoColor=white" alt="ClassRevive" /></a>
+
 </div>
 
-## About
+<br />
 
-I’m T1zzo. I build web products and automation, from websites and payment flows to bots and service integrations.
+I build automation and take software apart to see how it behaves.
 
-I also work on reverse engineering and game cheat development, exploring how software behaves and building tools around it.
+Websites, payment flows and the integrations between services on one side; reverse engineering, bytecode and game internals on the other. Based in the United Kingdom, building since 2021.
 
-## What I work on
+<br />
 
-- **Web development** — websites, dashboards, and online products
-- **Automation** — bots and integrations that connect services and handle routine workflows
-- **Reverse engineering** — understanding software through hands-on analysis
-- **Game tooling** — cheat development and experiments with game internals
+## ◆ ClassRevive
 
-## Teams & Projects
+**Recover readable Java from compiled code, and measure how much of it is right.**
 
-| Group | Years |
-| --- | :---: |
-| **DM Labs** | 2020–2021 |
-| **Meta107** | 2021–2022 |
-| **Cyberterium** | 2022–2023 |
-| **T1zzo** | 2026–Present |
+Point it at a `.class`, a `.jar` or an Android APK. ClassRevive runs four decompilers, recompiles every result with `javac`, compares it with the original bytecode, and keeps, method by method, the version the evidence supports.
 
-## Tools I use
+```
+CFR ────────┐
+Vineflower ─┤
+Procyon ────┼──▶ javac ──▶ compare with the original bytecode ──▶ keep the best, method by method
+JADX ───────┘
+```
 
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-111827?style=flat-square&logo=react" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=next.js" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=node.js" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Discord-111827?style=flat-square&logo=discord" alt="Discord" />
-</p>
+<a href="https://github.com/t1zzo/classrevive"><img src="https://img.shields.io/badge/Source-000000?style=flat-square&logo=github&logoColor=white" alt="Source" /></a>
+<a href="https://github.com/t1zzo/classrevive/releases"><img src="https://img.shields.io/badge/Download-000000?style=flat-square&logo=java&logoColor=white" alt="Download" /></a>
 
-## Find me
+<br />
 
-- Website: [t1zzo.com](https://t1zzo.com)
-- GitHub: [@t1zzo](https://github.com/t1zzo)
-- Discord: **t1zzo**
+## ◆ Also
 
----
+| | |
+| --- | --- |
+| **[Solaris](https://solaris-client.cc)** · Co-founder | Minecraft 1.8.9 client for Windows, with 105 modules. |
+| **T1zzo Studio** | Automation for websites, purchases, bots and the routine work around them. |
+
+<br />
+
+## ◆ Timeline
+
+```
+2026 — now    T1zzo
+2022 — 2023   Cyberterium
+2021 — 2022   Meta107
+2020 — 2021   DM Labs
+```
+
+<br />
 
 <div align="center">
-  <sub>Building since 2021 · Web, automation, and software internals.</sub>
+<sub><a href="https://t1zzo.com">t1zzo.com</a> · <a href="mailto:support@t1zzo.com">support@t1zzo.com</a></sub>
 </div>
