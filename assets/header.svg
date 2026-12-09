@@ -66,13 +66,14 @@
     </g>
     <rect class="cursor" x="66" y="262" width="12" height="3" fill="#fff"/>
 
-    <!-- mark -->
-    <g transform="translate(1032 152) scale(0.26)"><g class="rise r3" fill="#fff" fill-opacity="0.9">
-      <circle cx="256" cy="256" r="212" fill="none" stroke="#fff" stroke-opacity="0.18" stroke-width="4"/>
-      <g transform="translate(-8 0)">
-        <path d="M136 150H336V196H259V362H213V196H136Z"/>
-        <path d="M284 280L306 262H340V362H306V296L284 304Z"/>
-        <rect x="352" y="346" width="40" height="16"/>
+    <!-- mark: the [T1] logo -->
+    <g transform="translate(1024 146) scale(0.3)"><g class="rise r3">
+      <circle cx="230" cy="228" r="208" fill="none" stroke="#fff" stroke-opacity="0.2" stroke-width="3"/>
+      <g fill="#fff" fill-opacity="0.92">
+        <path d="M73 100H140V122H97V330H140V352H73Z" fill-opacity="0.7"/>
+        <path d="M387 100H320V122H363V330H320V352H387Z" fill-opacity="0.7"/>
+        <path d="M150 155H278V195H238V302H190V195H150Z"/>
+        <path d="M276 222H302V302H274V252L259 258V238Z"/>
       </g>
     </g></g>
   </g>
